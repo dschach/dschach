@@ -150,7 +150,6 @@ I'd love to compare notes on:
 <a href="https://salesforce.stackexchange.com/users/59/davidschach"><img src="https://salesforce.stackexchange.com/users/flair/59.png" width="208" height="58" alt="profile for DavidSchach at Salesforce Stack Exchange, Q&amp;A for Salesforce administrators, implementation experts, developers and anybody in-between" title="profile for DavidSchach at Salesforce Stack Exchange, Q&amp;A for Salesforce administrators, implementation experts, developers and anybody in-between"></a>
 
 <!-- SalesforceStackexchange:START -->
-
 - [Answer by DavidSchach for Insufficient access to view report in Visualforce?](https://salesforce.stackexchange.com/questions/438698/insufficient-access-to-view-report-in-visualforce/439192#439192)
 - [Answer by DavidSchach for Process builder create task](https://salesforce.stackexchange.com/questions/294672/process-builder-create-task/438985#438985)
 - [Answer by DavidSchach for enums - assigning values to constants](https://salesforce.stackexchange.com/questions/187602/enums-assigning-values-to-constants/436862#436862)
