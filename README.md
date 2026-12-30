@@ -2,9 +2,9 @@
 
 # Hi 👋 I'm David Schach
 
-**Salesforce architect, Apex developer, and the person who asks "but what stops someone from skipping the pipeline?"** 🛡️
+**I'm a Salesforce architect and DevSecOps specialist. I ask "What could possibly go wrong?" before we find out the hard way.**
 
-I'm the founder of [X-Squared On Demand](https://www.x2od.com), based in Sydney 🇦🇺. I have worked on <img src="https://raw.githubusercontent.com/dschach/dschach/main/media/Salesforce-logo.png" height="15" style="vertical-align: middle;"/> Salesforce since [Summer '06](https://resources.docs.salesforce.com/142/latest/en-us/sfdc/pdf/salesforce_summer06_release_notes.pdf) (API 7.0, and yes, that's a long time ⏳). These days I care most about code quality, metadata governance, and pipeline security.
+I'm the founder of [X-Squared On Demand](https://www.x2od.com), based in Sydney 🇦🇺. I have worked on <img src="media/logos/salesforce-text-blue.svg" height="15" align="absmiddle"/> Salesforce since [Summer '06](https://resources.docs.salesforce.com/142/latest/en-us/sfdc/pdf/salesforce_summer06_release_notes.pdf) (API 7.0, and yes, that's a long time ⏳). These days I care most about extensible architectural design, metadata quality, Salesforce governance, and pipeline security.
 
 <!-- badges:profile:start -->
 
@@ -17,10 +17,10 @@ I'm the founder of [X-Squared On Demand](https://www.x2od.com), based in Sydney 
 
 ## 🔭 What I'm working on
 
-- 🛡️ **Salesforce DevSecOps standards.** I'm combining what I've learned in more than two decades of Salesforce with researched best practices to build a blueprint that enterprise companies can follow for a secure, high-quality pipeline and Salesforce org. The full site is still in the oven 🧑‍🍳, but you can [skim the list of standards](https://davidschach.com/DevSecOpsStandards) now.
+- <img src="media/shield.svg" width="20" height="20" alt="Shield"> **Salesforce DevSecOps standards.** I'm combining what I've learned in more than two decades of Salesforce with researched best practices to build a blueprint that enterprise companies can follow for a secure, high-quality pipeline and Salesforce org. The full site is still in the oven 🧑‍🍳, but you can [skim the list of standards](https://davidschach.com/DevSecOpsStandards) now.
 - 🎨 **Highlight.js grammars for Salesforce.** [Apex](https://github.com/highlightjs/highlightjs-apex), [Visualforce](https://github.com/dschach/highlightjs-visualforce), and the new one, [Agent Script](https://github.com/dschach/highlightjs-agentscript) 🤖, so your code looks great on any web page.
 - 📚 **[sfdox](https://github.com/dschach/sfdox).** A documentation site and ApexDoc stubs for your Apex, from the command line or VS Code.
-- 🐛 **Sending fixes upstream.** I find odd behavior in the tools I use, so I report it and open a pull request. Recent targets: <img src="media/logos/pmd.png" height="15" alt="PMD logo"/>[PMD](https://github.com/pmd/pmd), [Salesforce Code Analyzer](https://github.com/forcedotcom/code-analyzer-core), and [Nebula Logger](https://github.com/jongpie/NebulaLogger).
+- 🐛 **Sending fixes upstream.** I find odd behavior in the tools I use, so I report it and open a pull request. Recent targets: [PMD](https://github.com/pmd/pmd), [Salesforce Code Analyzer](https://github.com/forcedotcom/code-analyzer-core), and [Nebula Logger](https://github.com/jongpie/NebulaLogger).
 
 ## 🌍 Spotted in the wild
 
@@ -47,9 +47,9 @@ My Apex grammar highlights code in some places you may know:
 | 🌀 [force-spinnerverbs](https://github.com/x2od/force-spinnerverbs)                                                     | Salesforce jokes for Claude's loading spinner. Very important work.                                                           |
 | 🎱 [ChatterBINGO](https://github.com/dschach/ChatterBINGO)                                                              | The only community-built app in the official Dreamforce app (2010)                                                            |
 
-## 🤝 Open source, the team sport
+## 🤝 Open source, a team sport
 
-More than **85 merged pull requests** in projects that belong to other people. Some favorites: [PMD](https://github.com/pmd/pmd), [SurveyForce](https://github.com/SalesforceLabs/survey-force), [ApexKit](https://github.com/codefriar/ApexKit), [CanTheUser](https://github.com/codefriar/CanTheUser), [Apex Rollup](https://github.com/jamessimone/apex-rollup), [ApexPMD](https://github.com/ChuckJonas/vscode-apex-pmd), and [ApexDox](https://github.com/no-stack-dub-sack/apexdox-vs-code).
+More than **85 merged pull requests** in projects that belong to other people. Some favorites: <img src="media/logos/pmd.png" height="15" alt="PMD logo" align="absbottom"/>[PMD](https://github.com/pmd/pmd), [SurveyForce](https://github.com/SalesforceLabs/survey-force), [ApexKit](https://github.com/codefriar/ApexKit), [CanTheUser](https://github.com/codefriar/CanTheUser), [Apex Rollup](https://github.com/jamessimone/apex-rollup), [ApexPMD](https://github.com/ChuckJonas/vscode-apex-pmd), and [ApexDox](https://github.com/no-stack-dub-sack/apexdox-vs-code).
 
 ## 🎤 On stage
 
@@ -58,18 +58,18 @@ More than **85 merged pull requests** in projects that belong to other people. S
 - 🔬 "Implementing CodeScan at Scale" at AutoRABIT Dev(H)ops (May 2025)
 - 🔐 "What Could Go Wrong If I Don't Build Secure Apex?" at Cactusforce (February 2025)
 
-The full list is in my [portfolio](https://my.visualcv.com/dschach_website/).
+💼 The full list is in my [portfolio](https://my.visualcv.com/dschach_website/).
 
 ## 💬 Let's talk
 
 I'd love to compare notes on:
 
-- 🧪 Custom PMD and XPath rules, for Apex and for metadata
-- 🐇 [CodeScan](https://www.autorabit.com/codescan/), [Code Analyzer](https://developer.salesforce.com/docs/platform/codeanalyzer/overview/), and how to get a team to like a blocking rule
-- 🔀 Pairing Release Please with [Gearset](https://gearset.com) or [AutoRABIT ARM](https://www.autorabit.com/products/automated-release-management/), so that admins get a readable changelog too
+- 🧪 Custom static code analysis rules, for Apex, Visualforce, Javascript, metadata, and more
+- 🐇 [CodeScan](https://www.autorabit.com/codescan/), [Code Analyzer](https://developer.salesforce.com/docs/platform/codeanalyzer/overview/), and how to get a team to like a 🛑 blocking rule
+- 🔀 Pairing [Release Please](https://github.com/googleapis/release-please) with <img src="media/logos/gearset.svg" height="15" alt="Gearset logo" align="absbottom"/> [Gearset](https://gearset.com) or <picture><source media="(prefers-color-scheme: dark)" srcset="media/logos/autorabit-dark.svg"><img src="media/logos/autorabit.svg" height="15" alt="AutoRABIT logo" align="absbottom"/></picture> [AutoRABIT ARM](https://www.autorabit.com/products/automated-release-management/), so that admins get a readable changelog too
 - ♿ Accessibility in Salesforce, which I'm learning more about
 - 🌱 Apprenticeships and equity in tech
-- <img src="media/logos/salesforce-cloud-blue.svg" height="10	" style="vertical-align: text-middle;" alt="Salesforce Developers logo"/> The **Salesforce 🤖 Agentic <img src="media/logos/einstein.svg" height="15" alt="Salesforce Einstein logo"/> Einstein 1️⃣ 1 <img src="media/logos/developer-favicon.svg" height="15" style="vertical-align: text-bottom;" alt="Salesforce Developers logo"/> Lightning 🕵️‍♂️ Agent 😵‍💫 36O Platform**, or whatever it's called by the time you read this
+- <img src="media/logos/salesforce-cloud-blue.svg" height="10" align="absmiddle" alt="Salesforce Developers logo"/> The **Salesforce 🤖 Agentic <img src="media/logos/einstein.svg" height="15" alt="Salesforce Einstein logo" align="absbottom"/> Einstein 1️⃣ 1 <img src="media/logos/developer-favicon.svg" height="15" align="absbottom" alt="Salesforce Developers logo"/> Lightning 🕵️‍♂️ Agent 😵‍💫 36O Platform**, or whatever it's called by the time you read this
 
 <!-- badges:contact:start -->
 
