@@ -4,7 +4,7 @@
 
 **Salesforce architect, Apex developer, and the person who asks "but what stops someone from skipping the pipeline?"** 🛡️
 
-I'm the founder of [X-Squared On Demand](https://www.x2od.com), based in Sydney 🇦🇺. I have worked on Salesforce since [Summer '06](https://resources.docs.salesforce.com/142/latest/en-us/sfdc/pdf/salesforce_summer06_release_notes.pdf) (API 7.0, and yes, that's a long time ⏳). These days I care most about code quality, metadata governance, and pipeline security.
+I'm the founder of [X-Squared On Demand](https://www.x2od.com), based in Sydney 🇦🇺. I have worked on <img src="https://raw.githubusercontent.com/dschach/dschach/main/media/Salesforce-logo.png" height="15" style="vertical-align: middle;"/> Salesforce since [Summer '06](https://resources.docs.salesforce.com/142/latest/en-us/sfdc/pdf/salesforce_summer06_release_notes.pdf) (API 7.0, and yes, that's a long time ⏳). These days I care most about code quality, metadata governance, and pipeline security.
 
 <!-- badges:profile:start -->
 
@@ -20,7 +20,7 @@ I'm the founder of [X-Squared On Demand](https://www.x2od.com), based in Sydney 
 - 🛡️ **Salesforce DevSecOps standards.** I'm combining what I've learned in more than two decades of Salesforce with researched best practices to build a blueprint that enterprise companies can follow for a secure, high-quality pipeline and Salesforce org. The full site is still in the oven 🧑‍🍳, but you can [skim the list of standards](https://davidschach.com/DevSecOpsStandards) now.
 - 🎨 **Highlight.js grammars for Salesforce.** [Apex](https://github.com/highlightjs/highlightjs-apex), [Visualforce](https://github.com/dschach/highlightjs-visualforce), and the new one, [Agent Script](https://github.com/dschach/highlightjs-agentscript) 🤖, so your code looks great on any web page.
 - 📚 **[sfdox](https://github.com/dschach/sfdox).** A documentation site and ApexDoc stubs for your Apex, from the command line or VS Code.
-- 🐛 **Sending fixes upstream.** I find odd behavior in the tools I use, so I report it and open a pull request. Recent targets: [PMD](https://github.com/pmd/pmd), [Salesforce Code Analyzer](https://github.com/forcedotcom/code-analyzer-core), and [Nebula Logger](https://github.com/jongpie/NebulaLogger).
+- 🐛 **Sending fixes upstream.** I find odd behavior in the tools I use, so I report it and open a pull request. Recent targets: <img src="media/logos/pmd.png" height="15" alt="PMD logo"/>[PMD](https://github.com/pmd/pmd), [Salesforce Code Analyzer](https://github.com/forcedotcom/code-analyzer-core), and [Nebula Logger](https://github.com/jongpie/NebulaLogger).
 
 ## 🌍 Spotted in the wild
 
@@ -35,17 +35,17 @@ My Apex grammar highlights code in some places you may know:
 
 ## 🧰 Things I built
 
-| Project                                                                                                                 | Why you might want it                                                                                              |
-| ----------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------ |
-| ⚡ [salesforce-trigger-framework](https://github.com/dschach/salesforce-trigger-framework)                              | A fast, fully documented trigger handler framework                                                                 |
-| ✅ [Action Plans](https://github.com/SalesforceLabs/ActionPlansV4)                                                      | Task templates from Salesforce Labs. I led version 4, and it's on the [AppExchange](https://sforce.co/3wWTEqK)     |
-| 👯 [duplicatehandling](https://github.com/dschach/duplicatehandling)                                                    | Duplicate records, tamed                                                                                           |
-| 🏷️ [record-types](https://github.com/dschach/record-types)                                                              | Quick, efficient RecordType lookups                                                                                |
-| 📣 [campaign-member-status](https://github.com/x2od/campaign-member-status)                                             | The right member statuses on every campaign (adapted from Sercante)                                                |
-| 💅 [prettier-config](https://github.com/x2od/prettier-config)                                                           | One Prettier configuration for all my projects, also on [npm](https://www.npmjs.com/package/@x2od/prettier-config) |
-| 🚀 [Starter workflows](https://github.com/x2od/.github) and [github-actions](https://github.com/dschach/github-actions) | Reusable GitHub Actions, Release Please, and Renovate setup                                                        |
-| 🌀 [force-spinnerverbs](https://github.com/x2od/force-spinnerverbs)                                                     | Salesforce jokes for Claude's loading spinner. Very important work                                                 |
-| 🎱 [ChatterBINGO](https://github.com/dschach/ChatterBINGO)                                                              | The only community-built app in the official Dreamforce app (2010)                                                 |
+| Project                                                                                                                 | Why you might want it                                                                                                         |
+| ----------------------------------------------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------------------------------------------------- |
+| ⚡ [salesforce-trigger-framework](https://github.com/dschach/salesforce-trigger-framework)                              | A fast, fully documented trigger handler framework                                                                            |
+| ✅ [Action Plans](https://github.com/SalesforceLabs/ActionPlansV4)                                                      | Task templates from Salesforce Labs. I led version 4, and it's on the [AppExchange](https://sforce.co/3wWTEqK)                |
+| 👯 [duplicatehandling](https://github.com/dschach/duplicatehandling)                                                    | Duplicate records, tamed                                                                                                      |
+| 🏷️ [record-types](https://github.com/dschach/record-types)                                                              | Quick, efficient RecordType lookups                                                                                           |
+| 📣 [campaign-member-status](https://github.com/x2od/campaign-member-status)                                             | The right member statuses on every campaign (adapted from Sercante)                                                           |
+| 💅 [Prettier Shared Config](https://github.com/x2od/prettier-config)                                                    | One Extensible Prettier configuration for all my projects, also on [npm](https://www.npmjs.com/package/@x2od/prettier-config) |
+| 🚀 [Starter workflows](https://github.com/x2od/.github) and [github-actions](https://github.com/dschach/github-actions) | Reusable GitHub Actions, Release Please, and Renovate setup                                                                   |
+| 🌀 [force-spinnerverbs](https://github.com/x2od/force-spinnerverbs)                                                     | Salesforce jokes for Claude's loading spinner. Very important work.                                                           |
+| 🎱 [ChatterBINGO](https://github.com/dschach/ChatterBINGO)                                                              | The only community-built app in the official Dreamforce app (2010)                                                            |
 
 ## 🤝 Open source, the team sport
 
@@ -69,7 +69,7 @@ I'd love to compare notes on:
 - 🔀 Pairing Release Please with [Gearset](https://gearset.com) or [AutoRABIT ARM](https://www.autorabit.com/products/automated-release-management/), so that admins get a readable changelog too
 - ♿ Accessibility in Salesforce, which I'm learning more about
 - 🌱 Apprenticeships and equity in tech
-- ☁️ The **Salesforce Einstein 1 Lightning Agent 36O Platform**, or whatever it's called by the time you read this
+- <img src="media/logos/salesforce-cloud-blue.svg" height="10	" style="vertical-align: text-middle;" alt="Salesforce Developers logo"/> The **Salesforce 🤖 Agentic <img src="media/logos/einstein.svg" height="15" alt="Salesforce Einstein logo"/> Einstein 1️⃣ 1 <img src="media/logos/developer-favicon.svg" height="15" style="vertical-align: text-bottom;" alt="Salesforce Developers logo"/> Lightning 🕵️‍♂️ Agent 😵‍💫 36O Platform**, or whatever it's called by the time you read this
 
 <!-- badges:contact:start -->
 
@@ -117,9 +117,15 @@ I'd love to compare notes on:
 ![Jira](media/badges/skills-jira.svg)
 [![Release Please](media/badges/skills-release-please.svg)](https://github.com/googleapis/release-please)
 [![Mend Renovate](media/badges/skills-mend-renovate.svg)](https://www.mend.io/mend-renovate/)
-[![highlight.js Apex](media/badges/skills-highlightjs-apex.svg)](https://github.com/highlightjs/highlightjs-apex)
 
 <!-- badges:skills:end -->
+
+[![highlight.js Apex version](https://img.shields.io/npm/v/highlightjs-apex?label=highlight.js%20Apex&style=flat-square&logo=data%3Aimage%2Fpng%3Bbase64%2CiVBORw0KGgoAAAANSUhEUgAAABwAAAAcBAMAAACAI8KnAAAAGFBMVEX49va0mJhiDg5mAABjAABaAABQAABFAAATsf6DAAAAvUlEQVR42rWQsW0CQRBF3yzr9HaHgJyDmIQCgAqQkCiAiArcBM3YMYJW9qCC2SMF3REcJ1siceLJnmbm6%2F8vc36P4x9RQRR9oSSlSJpih0W6EKpZuva%2FKwCWPZ4VXMl4GPFAymsaa071tHCAWgQLdeiOdy2AyX6BBzIA2hwm4cfVx7i99Sbbb%2B4SBRcBajJfKQdx4spB6csoGx2uo2xRU5Nj%2FSlthQfDeDCyDPhOyu8xAN%2FlxEDf2%2Bi3f6ruCXDyMc4Bfs2eAAAAAElFTkSuQmCC)](https://www.npmjs.com/package/highlightjs-apex)
+[![highlight.js Visualforce version](https://img.shields.io/npm/v/highlightjs-visualforce?label=highlight.js%20Visualforce&style=flat-square&logo=data%3Aimage%2Fpng%3Bbase64%2CiVBORw0KGgoAAAANSUhEUgAAABwAAAAcBAMAAACAI8KnAAAAGFBMVEX49va0mJhiDg5mAABjAABaAABQAABFAAATsf6DAAAAvUlEQVR42rWQsW0CQRBF3yzr9HaHgJyDmIQCgAqQkCiAiArcBM3YMYJW9qCC2SMF3REcJ1siceLJnmbm6%2F8vc36P4x9RQRR9oSSlSJpih0W6EKpZuva%2FKwCWPZ4VXMl4GPFAymsaa071tHCAWgQLdeiOdy2AyX6BBzIA2hwm4cfVx7i99Sbbb%2B4SBRcBajJfKQdx4spB6csoGx2uo2xRU5Nj%2FSlthQfDeDCyDPhOyu8xAN%2FlxEDf2%2Bi3f6ruCXDyMc4Bfs2eAAAAAElFTkSuQmCC)](https://www.npmjs.com/package/highlightjs-visualforce)
+[![highlight.js Agent Script version](https://img.shields.io/npm/v/highlightjs-agentscript?label=highlight.js%20Agent%20Script&style=flat-square&logo=data%3Aimage%2Fpng%3Bbase64%2CiVBORw0KGgoAAAANSUhEUgAAABwAAAAcBAMAAACAI8KnAAAAGFBMVEX49va0mJhiDg5mAABjAABaAABQAABFAAATsf6DAAAAvUlEQVR42rWQsW0CQRBF3yzr9HaHgJyDmIQCgAqQkCiAiArcBM3YMYJW9qCC2SMF3REcJ1siceLJnmbm6%2F8vc36P4x9RQRR9oSSlSJpih0W6EKpZuva%2FKwCWPZ4VXMl4GPFAymsaa071tHCAWgQLdeiOdy2AyX6BBzIA2hwm4cfVx7i99Sbbb%2B4SBRcBajJfKQdx4spB6csoGx2uo2xRU5Nj%2FSlthQfDeDCyDPhOyu8xAN%2FlxEDf2%2Bi3f6ruCXDyMc4Bfs2eAAAAAElFTkSuQmCC)](https://www.npmjs.com/package/highlightjs-agentscript)
+
+<!-- Downloads badge -->
+<!-- [![highlight.js Apex downloads](https://img.shields.io/npm/dt/highlightjs-apex?label=highlight.js%20Apex&style=flat-square&logo=data%3Aimage%2Fpng%3Bbase64%2CiVBORw0KGgoAAAANSUhEUgAAABwAAAAcBAMAAACAI8KnAAAAGFBMVEX49va0mJhiDg5mAABjAABaAABQAABFAAATsf6DAAAAvUlEQVR42rWQsW0CQRBF3yzr9HaHgJyDmIQCgAqQkCiAiArcBM3YMYJW9qCC2SMF3REcJ1siceLJnmbm6%2F8vc36P4x9RQRR9oSSlSJpih0W6EKpZuva%2FKwCWPZ4VXMl4GPFAymsaa071tHCAWgQLdeiOdy2AyX6BBzIA2hwm4cfVx7i99Sbbb%2B4SBRcBajJfKQdx4spB6csoGx2uo2xRU5Nj%2FSlthQfDeDCyDPhOyu8xAN%2FlxEDf2%2Bi3f6ruCXDyMc4Bfs2eAAAAAElFTkSuQmCC)](https://www.npmjs.com/package/highlightjs-apex) -->
 
 ---
 
