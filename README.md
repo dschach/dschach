@@ -58,6 +58,8 @@ More than **85 merged pull requests** in projects that belong to other people. S
 - 🔬 "Implementing CodeScan at Scale" at AutoRABIT Dev(H)ops (May 2025)
 - 🔐 "What Could Go Wrong If I Don't Build Secure Apex?" at Cactusforce (February 2025)
 
+📰 Off stage, I talked with the Salesforce Admins blog about where the admin role is going: ["Admins in the Agentic Era: In Conversation With David Schach"](https://admin.salesforce.com/blog/2026/the-next-gen-admin-in-conversation-with-david-schach) (May 2026).
+
 💼 The full list is in my [portfolio](https://my.visualcv.com/dschach_website/).
 
 ## 💬 Let's talk
@@ -130,6 +132,7 @@ I'd love to compare notes on:
 <summary>📝 <b>Latest from my blog</b></summary>
 
 <!-- BLOG-POSTS:START -->
+
 - [Prevent Duplicate Emails on Leads](https://www.x2od.com/2024/prevent-duplicate-lead-emails)
 - [Duplicate Record Item Enrichment and Auto-Deletion Code](https://www.x2od.com/2022/duplicate-record-items)
 - [Lightning Component With Running User Information](https://www.x2od.com/2015/lightning-component-running-user)
@@ -146,6 +149,7 @@ I'd love to compare notes on:
 <a href="https://salesforce.stackexchange.com/users/59/davidschach"><img src="https://salesforce.stackexchange.com/users/flair/59.png" width="208" height="58" alt="profile for DavidSchach at Salesforce Stack Exchange, Q&amp;A for Salesforce administrators, implementation experts, developers and anybody in-between" title="profile for DavidSchach at Salesforce Stack Exchange, Q&amp;A for Salesforce administrators, implementation experts, developers and anybody in-between"></a>
 
 <!-- SalesforceStackexchange:START -->
+
 - [Answer by DavidSchach for Insufficient access to view report in Visualforce?](https://salesforce.stackexchange.com/questions/438698/insufficient-access-to-view-report-in-visualforce/439192#439192)
 - [Answer by DavidSchach for Process builder create task](https://salesforce.stackexchange.com/questions/294672/process-builder-create-task/438985#438985)
 - [Answer by DavidSchach for enums - assigning values to constants](https://salesforce.stackexchange.com/questions/187602/enums-assigning-values-to-constants/436862#436862)
