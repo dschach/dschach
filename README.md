@@ -26,12 +26,12 @@ I'm the founder of [X-Squared On Demand](https://www.x2od.com), based in Sydney 
 
 My Apex grammar highlights code in some places you may know:
 
-| Project                                                                                                                             | What it is                                                                                  |
-| ----------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------- |
-| <img src="media/submarine.svg" width="20" height="20" alt="Submarine"> [SonarQube](https://github.com/SonarSource/sonarqube-webapp) | Code quality platform                                                                       |
-| 📋 [Planka](https://github.com/plankanban/planka)                                                                                   | Open-source project boards                                                                  |
-| 🏛️ [Software Heritage](https://github.com/SoftwareHeritage/swh-web)                                                                 | The universal archive of source code                                                        |
-| 📖 [IcApexDoc](https://github.com/RoseSilverSoftware/IcApexDoc)                                                                     | The documentation generator based on [Illuminated Cloud](https://www.illuminatedcloud.com/) |
+| Project                                                                                                                                               | What it is                                                                                  |
+| ----------------------------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------- |
+| <img src="media/submarine.svg" width="20" height="20" alt="Submarine" align="absbottom"> [SonarQube](https://github.com/SonarSource/sonarqube-webapp) | Code quality platform                                                                       |
+| 📋 [Planka](https://github.com/plankanban/planka)                                                                                                     | Open-source project boards                                                                  |
+| 🏛️ [Software Heritage](https://github.com/SoftwareHeritage/swh-web)                                                                                   | The universal archive of source code                                                        |
+| 📖 [IcApexDoc](https://github.com/RoseSilverSoftware/IcApexDoc)                                                                                       | The documentation generator based on [Illuminated Cloud](https://www.illuminatedcloud.com/) |
 
 ## 🧰 Things I built
 
@@ -39,17 +39,17 @@ My Apex grammar highlights code in some places you may know:
 | ----------------------------------------------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------------------------------------------------- |
 | ⚡ [salesforce-trigger-framework](https://github.com/dschach/salesforce-trigger-framework)                              | A fast, fully documented trigger handler framework                                                                            |
 | ✅ [Action Plans](https://github.com/SalesforceLabs/ActionPlansV4)                                                      | Task templates from Salesforce Labs. I led version 4, and it's on the [AppExchange](https://sforce.co/3wWTEqK)                |
+| 💅 [Prettier Shared Config](https://github.com/x2od/prettier-config)                                                    | One Extensible Prettier configuration for all my projects, also on [npm](https://www.npmjs.com/package/@x2od/prettier-config) |
 | 👯 [duplicatehandling](https://github.com/dschach/duplicatehandling)                                                    | Duplicate records, tamed                                                                                                      |
 | 🏷️ [record-types](https://github.com/dschach/record-types)                                                              | Quick, efficient RecordType lookups                                                                                           |
 | 📣 [campaign-member-status](https://github.com/x2od/campaign-member-status)                                             | The right member statuses on every campaign (adapted from Sercante)                                                           |
-| 💅 [Prettier Shared Config](https://github.com/x2od/prettier-config)                                                    | One Extensible Prettier configuration for all my projects, also on [npm](https://www.npmjs.com/package/@x2od/prettier-config) |
-| 🚀 [Starter workflows](https://github.com/x2od/.github) and [github-actions](https://github.com/dschach/github-actions) | Reusable GitHub Actions, Release Please, and Renovate setup                                                                   |
 | 🌀 [force-spinnerverbs](https://github.com/x2od/force-spinnerverbs)                                                     | Salesforce jokes for Claude's loading spinner. Very important work.                                                           |
+| 🚀 [Starter workflows](https://github.com/x2od/.github) and [github-actions](https://github.com/dschach/github-actions) | Reusable GitHub Actions, Release Please, and Renovate setup                                                                   |
 | 🎱 [ChatterBINGO](https://github.com/dschach/ChatterBINGO)                                                              | The only community-built app in the official Dreamforce app (2010)                                                            |
 
 ## 🤝 Open source, a team sport
 
-More than **85 merged pull requests** in projects that belong to other people. Some favorites: <img src="media/logos/pmd.png" height="15" alt="PMD logo" align="absbottom"/>[PMD](https://github.com/pmd/pmd), [SurveyForce](https://github.com/SalesforceLabs/survey-force), [ApexKit](https://github.com/codefriar/ApexKit), [CanTheUser](https://github.com/codefriar/CanTheUser), [Apex Rollup](https://github.com/jamessimone/apex-rollup), [ApexPMD](https://github.com/ChuckJonas/vscode-apex-pmd), and [ApexDox](https://github.com/no-stack-dub-sack/apexdox-vs-code).
+More than **85 merged pull requests** in projects that belong to other people. Some favorites: <!-- <img src="media/logos/pmd.png" height="15" alt="PMD logo" align=""/> -->[PMD](https://github.com/pmd/pmd), [SurveyForce](https://github.com/SalesforceLabs/survey-force), [ApexKit](https://github.com/codefriar/ApexKit), [CanTheUser](https://github.com/codefriar/CanTheUser), [Apex Rollup](https://github.com/jamessimone/apex-rollup), [ApexPMD](https://github.com/ChuckJonas/vscode-apex-pmd), and [ApexDox](https://github.com/no-stack-dub-sack/apexdox-vs-code).
 
 ## 🎤 On stage
 
@@ -64,9 +64,9 @@ More than **85 merged pull requests** in projects that belong to other people. S
 
 I'd love to compare notes on:
 
-- 🧪 Custom static code analysis rules, for Apex, Visualforce, Javascript, metadata, and more
+- 🧪 Custom static code analysis rules, for Apex, Visualforce, JavaScript, metadata, CSS, and more
 - 🐇 [CodeScan](https://www.autorabit.com/codescan/), [Code Analyzer](https://developer.salesforce.com/docs/platform/codeanalyzer/overview/), and how to get a team to like a 🛑 blocking rule
-- 🔀 Pairing [Release Please](https://github.com/googleapis/release-please) with <img src="media/logos/gearset.svg" height="15" alt="Gearset logo" align="absbottom"/> [Gearset](https://gearset.com) or <picture><source media="(prefers-color-scheme: dark)" srcset="media/logos/autorabit-dark.svg"><img src="media/logos/autorabit.svg" height="15" alt="AutoRABIT logo" align="absbottom"/></picture> [AutoRABIT ARM](https://www.autorabit.com/products/automated-release-management/), so that admins get a readable changelog too
+- 🔀 Pairing [Release Please](https://github.com/googleapis/release-please) with <img src="media/logos/gearset.svg" height="15" alt="Gearset logo" align="absmiddle"/> [Gearset](https://gearset.com) or <picture><source media="(prefers-color-scheme: dark)" srcset="media/logos/autorabit-dark.svg"><img src="media/logos/autorabit.svg" height="15" alt="AutoRABIT logo" align="absmiddle"/></picture> [AutoRABIT ARM](https://www.autorabit.com/products/automated-release-management/), so that admins get a readable changelog too
 - ♿ Accessibility in Salesforce, which I'm learning more about
 - 🌱 Apprenticeships and equity in tech
 - <img src="media/logos/salesforce-cloud-blue.svg" height="10" align="absmiddle" alt="Salesforce Developers logo"/> The **Salesforce 🤖 Agentic <img src="media/logos/einstein.svg" height="15" alt="Salesforce Einstein logo" align="absbottom"/> Einstein 1️⃣ 1 <img src="media/logos/developer-favicon.svg" height="15" align="absbottom" alt="Salesforce Developers logo"/> Lightning 🕵️‍♂️ Agent 😵‍💫 36O Platform**, or whatever it's called by the time you read this
@@ -120,13 +120,6 @@ I'd love to compare notes on:
 
 <!-- badges:skills:end -->
 
-[![highlight.js Apex version](https://img.shields.io/npm/v/highlightjs-apex?label=highlight.js%20Apex&style=flat-square&logo=data%3Aimage%2Fpng%3Bbase64%2CiVBORw0KGgoAAAANSUhEUgAAABwAAAAcBAMAAACAI8KnAAAAGFBMVEX49va0mJhiDg5mAABjAABaAABQAABFAAATsf6DAAAAvUlEQVR42rWQsW0CQRBF3yzr9HaHgJyDmIQCgAqQkCiAiArcBM3YMYJW9qCC2SMF3REcJ1siceLJnmbm6%2F8vc36P4x9RQRR9oSSlSJpih0W6EKpZuva%2FKwCWPZ4VXMl4GPFAymsaa071tHCAWgQLdeiOdy2AyX6BBzIA2hwm4cfVx7i99Sbbb%2B4SBRcBajJfKQdx4spB6csoGx2uo2xRU5Nj%2FSlthQfDeDCyDPhOyu8xAN%2FlxEDf2%2Bi3f6ruCXDyMc4Bfs2eAAAAAElFTkSuQmCC)](https://www.npmjs.com/package/highlightjs-apex)
-[![highlight.js Visualforce version](https://img.shields.io/npm/v/highlightjs-visualforce?label=highlight.js%20Visualforce&style=flat-square&logo=data%3Aimage%2Fpng%3Bbase64%2CiVBORw0KGgoAAAANSUhEUgAAABwAAAAcBAMAAACAI8KnAAAAGFBMVEX49va0mJhiDg5mAABjAABaAABQAABFAAATsf6DAAAAvUlEQVR42rWQsW0CQRBF3yzr9HaHgJyDmIQCgAqQkCiAiArcBM3YMYJW9qCC2SMF3REcJ1siceLJnmbm6%2F8vc36P4x9RQRR9oSSlSJpih0W6EKpZuva%2FKwCWPZ4VXMl4GPFAymsaa071tHCAWgQLdeiOdy2AyX6BBzIA2hwm4cfVx7i99Sbbb%2B4SBRcBajJfKQdx4spB6csoGx2uo2xRU5Nj%2FSlthQfDeDCyDPhOyu8xAN%2FlxEDf2%2Bi3f6ruCXDyMc4Bfs2eAAAAAElFTkSuQmCC)](https://www.npmjs.com/package/highlightjs-visualforce)
-[![highlight.js Agent Script version](https://img.shields.io/npm/v/highlightjs-agentscript?label=highlight.js%20Agent%20Script&style=flat-square&logo=data%3Aimage%2Fpng%3Bbase64%2CiVBORw0KGgoAAAANSUhEUgAAABwAAAAcBAMAAACAI8KnAAAAGFBMVEX49va0mJhiDg5mAABjAABaAABQAABFAAATsf6DAAAAvUlEQVR42rWQsW0CQRBF3yzr9HaHgJyDmIQCgAqQkCiAiArcBM3YMYJW9qCC2SMF3REcJ1siceLJnmbm6%2F8vc36P4x9RQRR9oSSlSJpih0W6EKpZuva%2FKwCWPZ4VXMl4GPFAymsaa071tHCAWgQLdeiOdy2AyX6BBzIA2hwm4cfVx7i99Sbbb%2B4SBRcBajJfKQdx4spB6csoGx2uo2xRU5Nj%2FSlthQfDeDCyDPhOyu8xAN%2FlxEDf2%2Bi3f6ruCXDyMc4Bfs2eAAAAAElFTkSuQmCC)](https://www.npmjs.com/package/highlightjs-agentscript)
-
-<!-- Downloads badge -->
-<!-- [![highlight.js Apex downloads](https://img.shields.io/npm/dt/highlightjs-apex?label=highlight.js%20Apex&style=flat-square&logo=data%3Aimage%2Fpng%3Bbase64%2CiVBORw0KGgoAAAANSUhEUgAAABwAAAAcBAMAAACAI8KnAAAAGFBMVEX49va0mJhiDg5mAABjAABaAABQAABFAAATsf6DAAAAvUlEQVR42rWQsW0CQRBF3yzr9HaHgJyDmIQCgAqQkCiAiArcBM3YMYJW9qCC2SMF3REcJ1siceLJnmbm6%2F8vc36P4x9RQRR9oSSlSJpih0W6EKpZuva%2FKwCWPZ4VXMl4GPFAymsaa071tHCAWgQLdeiOdy2AyX6BBzIA2hwm4cfVx7i99Sbbb%2B4SBRcBajJfKQdx4spB6csoGx2uo2xRU5Nj%2FSlthQfDeDCyDPhOyu8xAN%2FlxEDf2%2Bi3f6ruCXDyMc4Bfs2eAAAAAElFTkSuQmCC)](https://www.npmjs.com/package/highlightjs-apex) -->
-
 ---
 
 <!-- prettier-ignore-start -->
@@ -134,6 +127,7 @@ I'd love to compare notes on:
 <summary>📝 <b>Latest from my blog</b></summary>
 
 <!-- BLOG-POSTS:START -->
+
 - [Prevent Duplicate Emails on Leads](https://www.x2od.com/2024/prevent-duplicate-lead-emails)
 - [Duplicate Record Item Enrichment and Auto-Deletion Code](https://www.x2od.com/2022/duplicate-record-items)
 - [Lightning Component With Running User Information](https://www.x2od.com/2015/lightning-component-running-user)
@@ -150,6 +144,7 @@ I'd love to compare notes on:
 <a href="https://salesforce.stackexchange.com/users/59/davidschach"><img src="https://salesforce.stackexchange.com/users/flair/59.png" width="208" height="58" alt="profile for DavidSchach at Salesforce Stack Exchange, Q&amp;A for Salesforce administrators, implementation experts, developers and anybody in-between" title="profile for DavidSchach at Salesforce Stack Exchange, Q&amp;A for Salesforce administrators, implementation experts, developers and anybody in-between"></a>
 
 <!-- SalesforceStackexchange:START -->
+
 - [Answer by DavidSchach for Insufficient access to view report in Visualforce?](https://salesforce.stackexchange.com/questions/438698/insufficient-access-to-view-report-in-visualforce/439192#439192)
 - [Answer by DavidSchach for Process builder create task](https://salesforce.stackexchange.com/questions/294672/process-builder-create-task/438985#438985)
 - [Answer by DavidSchach for enums - assigning values to constants](https://salesforce.stackexchange.com/questions/187602/enums-assigning-values-to-constants/436862#436862)
