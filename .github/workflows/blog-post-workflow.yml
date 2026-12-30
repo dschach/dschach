@@ -14,7 +14,7 @@ jobs:
       - name: Checkout
         uses: actions/checkout@v7
       - name: Pull in my blog posts
-        uses: gautamkrishnar/blog-post-workflow@master
+        uses: gautamkrishnar/blog-post-workflow@7d88c6958c21b0d0032567cd37f0eb93f1afce8b # 1.9.8
         with:
           comment_tag_name: 'BLOG-POSTS'
           commit_message: 'Updated README with the latest blog posts'
@@ -24,7 +24,7 @@ jobs:
           enable_keepalive: false
           tag_post_pre_newline: true
       - name: Pull RSS feed from Salesforce.Stackexchange
-        uses: gautamkrishnar/blog-post-workflow@master
+        uses: gautamkrishnar/blog-post-workflow@7d88c6958c21b0d0032567cd37f0eb93f1afce8b # 1.9.8
         with:
           comment_tag_name: 'SalesforceStackexchange'
           commit_message: 'Updated README with the latest Salesforce.Stackexchange data'
