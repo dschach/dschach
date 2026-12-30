@@ -134,7 +134,6 @@ I'd love to compare notes on:
 <summary>📝 <b>Latest from my blog</b></summary>
 
 <!-- BLOG-POSTS:START -->
-
 - [Prevent Duplicate Emails on Leads](https://www.x2od.com/2024/prevent-duplicate-lead-emails)
 - [Duplicate Record Item Enrichment and Auto-Deletion Code](https://www.x2od.com/2022/duplicate-record-items)
 - [Lightning Component With Running User Information](https://www.x2od.com/2015/lightning-component-running-user)
