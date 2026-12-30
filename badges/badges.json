@@ -194,22 +194,19 @@
 				"id": "highlightjs-apex",
 				"alt": "highlight.js Apex version",
 				"imageUrl": "https://img.shields.io/npm/v/highlightjs-apex?label=highlight.js%20Apex&style=flat-square&logo=data%3Aimage%2Fpng%3Bbase64%2CiVBORw0KGgoAAAANSUhEUgAAABwAAAAcBAMAAACAI8KnAAAAGFBMVEX49va0mJhiDg5mAABjAABaAABQAABFAAATsf6DAAAAvUlEQVR42rWQsW0CQRBF3yzr9HaHgJyDmIQCgAqQkCiAiArcBM3YMYJW9qCC2SMF3REcJ1siceLJnmbm6%2F8vc36P4x9RQRR9oSSlSJpih0W6EKpZuva%2FKwCWPZ4VXMl4GPFAymsaa071tHCAWgQLdeiOdy2AyX6BBzIA2hwm4cfVx7i99Sbbb%2B4SBRcBajJfKQdx4spB6csoGx2uo2xRU5Nj%2FSlthQfDeDCyDPhOyu8xAN%2FlxEDf2%2Bi3f6ruCXDyMc4Bfs2eAAAAAElFTkSuQmCC",
-				"url": "https://www.npmjs.com/package/highlightjs-apex",
-				"hidden": true
+				"url": "https://www.npmjs.com/package/highlightjs-apex"
 			},
 			{
 				"id": "highlightjs-visualforce",
 				"alt": "highlight.js Visualforce version",
 				"imageUrl": "https://img.shields.io/npm/v/highlightjs-visualforce?label=highlight.js%20Visualforce&style=flat-square&logo=data%3Aimage%2Fpng%3Bbase64%2CiVBORw0KGgoAAAANSUhEUgAAABwAAAAcBAMAAACAI8KnAAAAGFBMVEX49va0mJhiDg5mAABjAABaAABQAABFAAATsf6DAAAAvUlEQVR42rWQsW0CQRBF3yzr9HaHgJyDmIQCgAqQkCiAiArcBM3YMYJW9qCC2SMF3REcJ1siceLJnmbm6%2F8vc36P4x9RQRR9oSSlSJpih0W6EKpZuva%2FKwCWPZ4VXMl4GPFAymsaa071tHCAWgQLdeiOdy2AyX6BBzIA2hwm4cfVx7i99Sbbb%2B4SBRcBajJfKQdx4spB6csoGx2uo2xRU5Nj%2FSlthQfDeDCyDPhOyu8xAN%2FlxEDf2%2Bi3f6ruCXDyMc4Bfs2eAAAAAElFTkSuQmCC",
-				"url": "https://www.npmjs.com/package/highlightjs-visualforce",
-				"hidden": true
+				"url": "https://www.npmjs.com/package/highlightjs-visualforce"
 			},
 			{
 				"id": "highlightjs-agentscript",
 				"alt": "highlight.js Agent Script version",
 				"imageUrl": "https://img.shields.io/npm/v/highlightjs-agentscript?label=highlight.js%20Agent%20Script&style=flat-square&logo=data%3Aimage%2Fpng%3Bbase64%2CiVBORw0KGgoAAAANSUhEUgAAABwAAAAcBAMAAACAI8KnAAAAGFBMVEX49va0mJhiDg5mAABjAABaAABQAABFAAATsf6DAAAAvUlEQVR42rWQsW0CQRBF3yzr9HaHgJyDmIQCgAqQkCiAiArcBM3YMYJW9qCC2SMF3REcJ1siceLJnmbm6%2F8vc36P4x9RQRR9oSSlSJpih0W6EKpZuva%2FKwCWPZ4VXMl4GPFAymsaa071tHCAWgQLdeiOdy2AyX6BBzIA2hwm4cfVx7i99Sbbb%2B4SBRcBajJfKQdx4spB6csoGx2uo2xRU5Nj%2FSlthQfDeDCyDPhOyu8xAN%2FlxEDf2%2Bi3f6ruCXDyMc4Bfs2eAAAAAElFTkSuQmCC",
-				"url": "https://www.npmjs.com/package/highlightjs-agentscript",
-				"hidden": true
+				"url": "https://www.npmjs.com/package/highlightjs-agentscript"
 			}
 		]
 	},

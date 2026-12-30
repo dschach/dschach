@@ -117,6 +117,9 @@ I'd love to compare notes on:
 ![Jira](media/badges/skills-jira.svg)
 [![Release Please](media/badges/skills-release-please.svg)](https://github.com/googleapis/release-please)
 [![Mend Renovate](media/badges/skills-mend-renovate.svg)](https://www.mend.io/mend-renovate/)
+[![highlight.js Apex version](https://img.shields.io/npm/v/highlightjs-apex?label=highlight.js%20Apex&style=flat-square&logo=data%3Aimage%2Fpng%3Bbase64%2CiVBORw0KGgoAAAANSUhEUgAAABwAAAAcBAMAAACAI8KnAAAAGFBMVEX49va0mJhiDg5mAABjAABaAABQAABFAAATsf6DAAAAvUlEQVR42rWQsW0CQRBF3yzr9HaHgJyDmIQCgAqQkCiAiArcBM3YMYJW9qCC2SMF3REcJ1siceLJnmbm6%2F8vc36P4x9RQRR9oSSlSJpih0W6EKpZuva%2FKwCWPZ4VXMl4GPFAymsaa071tHCAWgQLdeiOdy2AyX6BBzIA2hwm4cfVx7i99Sbbb%2B4SBRcBajJfKQdx4spB6csoGx2uo2xRU5Nj%2FSlthQfDeDCyDPhOyu8xAN%2FlxEDf2%2Bi3f6ruCXDyMc4Bfs2eAAAAAElFTkSuQmCC)](https://www.npmjs.com/package/highlightjs-apex)
+[![highlight.js Visualforce version](https://img.shields.io/npm/v/highlightjs-visualforce?label=highlight.js%20Visualforce&style=flat-square&logo=data%3Aimage%2Fpng%3Bbase64%2CiVBORw0KGgoAAAANSUhEUgAAABwAAAAcBAMAAACAI8KnAAAAGFBMVEX49va0mJhiDg5mAABjAABaAABQAABFAAATsf6DAAAAvUlEQVR42rWQsW0CQRBF3yzr9HaHgJyDmIQCgAqQkCiAiArcBM3YMYJW9qCC2SMF3REcJ1siceLJnmbm6%2F8vc36P4x9RQRR9oSSlSJpih0W6EKpZuva%2FKwCWPZ4VXMl4GPFAymsaa071tHCAWgQLdeiOdy2AyX6BBzIA2hwm4cfVx7i99Sbbb%2B4SBRcBajJfKQdx4spB6csoGx2uo2xRU5Nj%2FSlthQfDeDCyDPhOyu8xAN%2FlxEDf2%2Bi3f6ruCXDyMc4Bfs2eAAAAAElFTkSuQmCC)](https://www.npmjs.com/package/highlightjs-visualforce)
+[![highlight.js Agent Script version](https://img.shields.io/npm/v/highlightjs-agentscript?label=highlight.js%20Agent%20Script&style=flat-square&logo=data%3Aimage%2Fpng%3Bbase64%2CiVBORw0KGgoAAAANSUhEUgAAABwAAAAcBAMAAACAI8KnAAAAGFBMVEX49va0mJhiDg5mAABjAABaAABQAABFAAATsf6DAAAAvUlEQVR42rWQsW0CQRBF3yzr9HaHgJyDmIQCgAqQkCiAiArcBM3YMYJW9qCC2SMF3REcJ1siceLJnmbm6%2F8vc36P4x9RQRR9oSSlSJpih0W6EKpZuva%2FKwCWPZ4VXMl4GPFAymsaa071tHCAWgQLdeiOdy2AyX6BBzIA2hwm4cfVx7i99Sbbb%2B4SBRcBajJfKQdx4spB6csoGx2uo2xRU5Nj%2FSlthQfDeDCyDPhOyu8xAN%2FlxEDf2%2Bi3f6ruCXDyMc4Bfs2eAAAAAElFTkSuQmCC)](https://www.npmjs.com/package/highlightjs-agentscript)
 
 <!-- badges:skills:end -->
 
@@ -127,6 +130,7 @@ I'd love to compare notes on:
 <summary>📝 <b>Latest from my blog</b></summary>
 
 <!-- BLOG-POSTS:START -->
+
 - [Prevent Duplicate Emails on Leads](https://www.x2od.com/2024/prevent-duplicate-lead-emails)
 - [Duplicate Record Item Enrichment and Auto-Deletion Code](https://www.x2od.com/2022/duplicate-record-items)
 - [Lightning Component With Running User Information](https://www.x2od.com/2015/lightning-component-running-user)
@@ -143,6 +147,7 @@ I'd love to compare notes on:
 <a href="https://salesforce.stackexchange.com/users/59/davidschach"><img src="https://salesforce.stackexchange.com/users/flair/59.png" width="208" height="58" alt="profile for DavidSchach at Salesforce Stack Exchange, Q&amp;A for Salesforce administrators, implementation experts, developers and anybody in-between" title="profile for DavidSchach at Salesforce Stack Exchange, Q&amp;A for Salesforce administrators, implementation experts, developers and anybody in-between"></a>
 
 <!-- SalesforceStackexchange:START -->
+
 - [Answer by DavidSchach for Insufficient access to view report in Visualforce?](https://salesforce.stackexchange.com/questions/438698/insufficient-access-to-view-report-in-visualforce/439192#439192)
 - [Answer by DavidSchach for Process builder create task](https://salesforce.stackexchange.com/questions/294672/process-builder-create-task/438985#438985)
 - [Answer by DavidSchach for enums - assigning values to constants](https://salesforce.stackexchange.com/questions/187602/enums-assigning-values-to-constants/436862#436862)
