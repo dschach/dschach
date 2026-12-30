@@ -20,6 +20,7 @@ I'm the founder of [X-Squared On Demand](https://www.x2od.com), based in Sydney 
 - <img src="media/shield.svg" width="20" height="20" alt="Shield"> **Salesforce DevSecOps standards.** I'm combining what I've learned in more than two decades of Salesforce with researched best practices to build a blueprint that enterprise companies can follow for a secure, high-quality pipeline and Salesforce org. The full site is still in the oven 🧑‍🍳, but you can [skim the list of standards](https://davidschach.com/DevSecOpsStandards) now.
 - 🎨 **Highlight.js grammars for Salesforce.** [Apex](https://github.com/highlightjs/highlightjs-apex), [Visualforce](https://github.com/dschach/highlightjs-visualforce), and the new one, [Agent Script](https://github.com/dschach/highlightjs-agentscript) 🤖, so your code looks great on any web page.
 - 📚 **[sfdox](https://github.com/dschach/sfdox).** A documentation site and ApexDoc stubs for your Apex, from the command line or VS Code.
+- 🌱 **[Zensical](https://zensical.org).** My new interest: a website generator that turns Markdown into a site, from the creators of Material for MkDocs. It builds my DevSecOps standards site, and sfdox writes Apex documentation for it.
 - 🐛 **Sending fixes upstream.** I find odd behavior in the tools I use, so I report it and open a pull request. Recent targets: [PMD](https://github.com/pmd/pmd), [Salesforce Code Analyzer](https://github.com/forcedotcom/code-analyzer-core), and [Nebula Logger](https://github.com/jongpie/NebulaLogger).
 
 ## 🌍 Spotted in the wild
@@ -58,6 +59,8 @@ More than **85 merged pull requests** in projects that belong to other people. S
 - 🔬 "Implementing CodeScan at Scale" at AutoRABIT Dev(H)ops (May 2025)
 - 🔐 "What Could Go Wrong If I Don't Build Secure Apex?" at Cactusforce (February 2025)
 
+📰 Off stage, I talked with the Salesforce Admins blog about where the admin role is going: ["Admins in the Agentic Era: In Conversation With David Schach"](https://admin.salesforce.com/blog/2026/the-next-gen-admin-in-conversation-with-david-schach) (May 2026).
+
 💼 The full list is in my [portfolio](https://my.visualcv.com/dschach_website/).
 
 ## 💬 Let's talk
@@ -91,7 +94,7 @@ I'd love to compare notes on:
 - 🇿🇦 Born in South Africa, and I have also lived in the United States, Israel, and Australia
 - 🇺🇸 Original Salesforce Architect for the Obama reelection campaign
 - 🐦 Founder of the Dreamforce Tweetup
-- 🏅 18 Salesforce certifications, All-Star Trailhead Ranger, and former Salesforce MVP
+- 🏅 18 Salesforce certifications and All-Star Trailhead Ranger, and I was a Salesforce MVP
 - 🧠 Life Member of Mensa
 - 🧙 I once surfaced a dwarf error message in Salesforce (IYKYK)
 - ✍️ I will defend the Oxford comma to the end
