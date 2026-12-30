@@ -1,4 +1,15 @@
 {
 	"$schema": "https://docs.renovatebot.com/renovate-schema.json",
-	"extends": ["github>x2od/.github:renovate.jsonc"]
+	"extends": ["github>x2od/.github:renovate.jsonc"],
+	"packageRules": [
+		{
+			"description": "This action can write to the repository, so it is pinned to a commit SHA. Suggest each new release, which the shared preset turns off",
+			"matchManagers": ["github-actions"],
+			"matchPackageNames": ["gautamkrishnar/blog-post-workflow"],
+			"matchUpdateTypes": ["minor", "patch", "pin", "pinDigest", "digest"],
+			"enabled": true,
+			"automerge": false,
+			"autoApprove": false
+		}
+	]
 }
