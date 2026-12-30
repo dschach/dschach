@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" role="img" aria-label="Submarine">
+	<path d="M17 11V4h5" fill="none" stroke="#d98200" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" />
+	<path d="M11 14l1.5-5h8l1.5 5z" fill="#f2a100" />
+	<path d="M6 19L1 13.5v11z" fill="#d98200" />
+	<rect x="4" y="12.5" width="27" height="14" rx="7" fill="#ffc21a" />
+	<path d="M4.6 21.5h25.8a7 7 0 0 1-6.4 5H11a7 7 0 0 1-6.4-5z" fill="#f2a100" />
+	<g fill="#bfe9ff" stroke="#1f4e79" stroke-width="1.4">
+		<circle cx="11.5" cy="18" r="2.3" />
+		<circle cx="18" cy="18" r="2.3" />
+		<circle cx="24.5" cy="18" r="2.3" />
+	</g>
+</svg>

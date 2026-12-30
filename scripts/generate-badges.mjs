@@ -51,6 +51,9 @@ function renderBadge(badge) {
 
 const withLink = (image, url) => (url ? `[${image}](${url})` : image);
 
+// A live badge has an imageUrl, for example from shields.io, so no local SVG is generated for it
+const liveBadge = ({ alt, imageUrl, url }) => withLink(`![${alt}](${imageUrl})`, url);
+
 const data = JSON.parse(readFileSync(BADGES_JSON, 'utf8'));
 mkdirSync(OUTPUT_DIR, { recursive: true });
 for (const file of readdirSync(OUTPUT_DIR).filter((name) => name.endsWith('.svg'))) {
@@ -60,12 +63,16 @@ for (const file of readdirSync(OUTPUT_DIR).filter((name) => name.endsWith('.svg'
 const markdown = {};
 const failures = [];
 
-markdown.profile = data.profile.badges.filter((badge) => !badge.hidden).map((badge) => withLink(`![${badge.alt}](${badge.imageUrl})`, badge.url));
+markdown.profile = data.profile.badges.filter((badge) => !badge.hidden).map(liveBadge);
 
 for (const section of GENERATED_SECTIONS) {
 	markdown[section] = [];
 	for (const badge of data[section].badges) {
 		if (badge.hidden) continue;
+		if (badge.imageUrl) {
+			markdown[section].push(liveBadge(badge));
+			continue;
+		}
 		const fileName = `${section}-${badge.id}.svg`;
 		try {
 			writeFileSync(join(OUTPUT_DIR, fileName), renderBadge(badge));
