@@ -20,6 +20,7 @@ I'm the founder of [X-Squared On Demand](https://www.x2od.com), based in Sydney 
 - <img src="media/shield.svg" width="20" height="20" alt="Shield"> **Salesforce DevSecOps standards.** I'm combining what I've learned in more than two decades of Salesforce with researched best practices to build a blueprint that enterprise companies can follow for a secure, high-quality pipeline and Salesforce org. The full site is still in the oven 🧑‍🍳, but you can [skim the list of standards](https://davidschach.com/DevSecOpsStandards) now.
 - 🎨 **Highlight.js grammars for Salesforce.** [Apex](https://github.com/highlightjs/highlightjs-apex), [Visualforce](https://github.com/dschach/highlightjs-visualforce), and the new one, [Agent Script](https://github.com/dschach/highlightjs-agentscript) 🤖, so your code looks great on any web page.
 - 📚 **[sfdox](https://github.com/dschach/sfdox).** A documentation site and ApexDoc stubs for your Apex, from the command line or VS Code.
+- 🌱 **[Zensical](https://zensical.org).** My new interest: a website generator that turns Markdown into a site, from the creators of Material for MkDocs. It builds my DevSecOps standards site, and sfdox writes Apex documentation for it.
 - 🐛 **Sending fixes upstream.** I find odd behavior in the tools I use, so I report it and open a pull request. Recent targets: [PMD](https://github.com/pmd/pmd), [Salesforce Code Analyzer](https://github.com/forcedotcom/code-analyzer-core), and [Nebula Logger](https://github.com/jongpie/NebulaLogger).
 
 ## 🌍 Spotted in the wild
@@ -93,7 +94,7 @@ I'd love to compare notes on:
 - 🇿🇦 Born in South Africa, and I have also lived in the United States, Israel, and Australia
 - 🇺🇸 Original Salesforce Architect for the Obama reelection campaign
 - 🐦 Founder of the Dreamforce Tweetup
-- 🏅 18 Salesforce certifications, All-Star Trailhead Ranger, and former Salesforce MVP
+- 🏅 18 Salesforce certifications and All-Star Trailhead Ranger, and I was a Salesforce MVP
 - 🧠 Life Member of Mensa
 - 🧙 I once surfaced a dwarf error message in Salesforce (IYKYK)
 - ✍️ I will defend the Oxford comma to the end
@@ -132,6 +133,7 @@ I'd love to compare notes on:
 <summary>📝 <b>Latest from my blog</b></summary>
 
 <!-- BLOG-POSTS:START -->
+
 - [Prevent Duplicate Emails on Leads](https://www.x2od.com/2024/prevent-duplicate-lead-emails)
 - [Duplicate Record Item Enrichment and Auto-Deletion Code](https://www.x2od.com/2022/duplicate-record-items)
 - [Lightning Component With Running User Information](https://www.x2od.com/2015/lightning-component-running-user)
@@ -148,6 +150,7 @@ I'd love to compare notes on:
 <a href="https://salesforce.stackexchange.com/users/59/davidschach"><img src="https://salesforce.stackexchange.com/users/flair/59.png" width="208" height="58" alt="profile for DavidSchach at Salesforce Stack Exchange, Q&amp;A for Salesforce administrators, implementation experts, developers and anybody in-between" title="profile for DavidSchach at Salesforce Stack Exchange, Q&amp;A for Salesforce administrators, implementation experts, developers and anybody in-between"></a>
 
 <!-- SalesforceStackexchange:START -->
+
 - [Answer by DavidSchach for Insufficient access to view report in Visualforce?](https://salesforce.stackexchange.com/questions/438698/insufficient-access-to-view-report-in-visualforce/439192#439192)
 - [Answer by DavidSchach for Process builder create task](https://salesforce.stackexchange.com/questions/294672/process-builder-create-task/438985#438985)
 - [Answer by DavidSchach for enums - assigning values to constants](https://salesforce.stackexchange.com/questions/187602/enums-assigning-values-to-constants/436862#436862)
